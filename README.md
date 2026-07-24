@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hello, I'm Valentin Tuyishime
 
-<!--
-**vavatyler/vavatyler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full-Stack Software Developer | Digital Systems Specialist
 
-Here are some ideas to get you started:
+### 🌐 My Portfolio
+**[Visit My Portfolio](https://my-portfolio-rosy-mu-29.vercel.app)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💼 About Me
+I'm a Full-Stack Software Developer passionate about building scalable digital solutions, enterprise applications, and technology solutions that solve real-world business problems.
+
+### 🛠️ Skills
+- React.js, Next.js, JavaScript, TypeScript
+- Node.js, Express.js, Java, Spring Boot
+- MySQL, PostgreSQL, MongoDB
+- Git, Docker, Linux
+
+### 📫 Contact Me
+- **Portfolio:** https://my-portfolio-rosy-mu-29.vercel.app
+- **Email:** tuyishimevalentin10@gmail.com
+- **LinkedIn:** https://linkedin.com/in/tuyishime-valentin-6ba384210
+
+---
+⭐️ From [vavatyler](https://github.com/vavatyler)
